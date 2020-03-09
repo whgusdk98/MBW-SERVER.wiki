@@ -9,4 +9,5 @@ mbw server wiki
 
 ## Path
 - [새로운 경로 추가](https://github.com/whgusdk98/server/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%EA%B2%BD%EB%A1%9C-%EC%B6%94%EA%B0%80)
+- [문제 지역 제보](https://github.com/whgusdk98/server/wiki/%EB%AC%B8%EC%A0%9C-%EC%A7%80%EC%97%AD-%EC%A0%9C%EB%B3%B4)
 - [길찾기](https://github.com/whgusdk98/server/wiki/%EA%B8%B8%EC%B0%BE%EA%B8%B0)
